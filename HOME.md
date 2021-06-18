@@ -18,3 +18,17 @@ If you have to use python or python3 depends on your python installation. With t
 python --version
 ```
 you can check the python version, ESPEasyFlasher required Python 3.
+## Feature of EEF
+* EEF is a cross-platform software, because it is implemented as python script
+* Customization without source code changes over an json file
+* Using your own logo to share your ESP ideas 
+* easy configuration of esptool parameter by eef files
+* Integrated Serial Monitor
+* Reset via RTS pins
+* EEF Releases contains executable binaries for different platforms as examples, created with pyinstaller. You can take this examples with you own ESP binaries, customizing it, and share it with you Customers/Followers.
+
+## Try it out!
+It is very simple, what you need is an ESP8266 or ESP32. Download the zip file for you specific platform. Unzip the file an start the executable.
+The zip files contains 2 example for an ESP8266 and the same 2 example for an ESP32
+1. Blinking LED on ESP board
+1. jQuery Web Interface to switch on/off the LED on the ESP board
