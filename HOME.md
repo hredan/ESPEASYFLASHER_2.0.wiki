@@ -23,7 +23,7 @@ you can check the python version, ESPEasyFlasher required Python 3.
 * Customization without source code changes over an json file
 * Using your own logo to share your ESP ideas 
 * easy configuration of esptool parameter by eef files
-* Integrated Serial Monitor
+* [Integrated Serial Monitor](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/Serial-Monitor)
 * Reset via RTS pins
 * EEF Releases contains executable binaries for different platforms as examples, created with pyinstaller. You can take this examples with you own ESP binaries, customizing it, and share it with you Customers/Followers.
 
