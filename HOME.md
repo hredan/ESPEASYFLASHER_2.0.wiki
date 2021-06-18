@@ -29,6 +29,6 @@ you can check the python version, ESPEasyFlasher required Python 3.
 
 ## Try it out!
 It is very simple, what you need is an ESP8266 or ESP32. Download the zip file for you specific platform. Unzip the file an start the executable.
-The zip files contains 2 example for an ESP8266 and the same 2 example for an ESP32
+The zip files contains 2 examples for an ESP8266 and the same 2 example for an ESP32
 1. Blinking LED on ESP board
 1. jQuery Web Interface to switch on/off the LED on the ESP board
