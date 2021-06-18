@@ -18,7 +18,7 @@ If you have to use python or python3 depends on your python installation. With t
 python --version
 ```
 you can check the python version, ESPEasyFlasher required Python 3.
-## Feature of EEF
+## Features of EEF
 * EEF is a cross-platform software, because it is implemented as python script
 * Customization without source code changes over an json file
 * Using your own logo to share your ESP ideas 
