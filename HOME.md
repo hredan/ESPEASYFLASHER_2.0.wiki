@@ -1,5 +1,5 @@
 # Welcome to the ESPEASYFLASHER_2.0 wiki!
-![image](https://user-images.githubusercontent.com/48091357/122582414-6ed3b600-d058-11eb-8438-9362fc8a7c5d.png)
+![EEF_CrossSoftware_3000ms](https://user-images.githubusercontent.com/48091357/123086748-1881c100-d424-11eb-9189-bef6e9a8bbd9.gif)
 ## What is the ESPEasyFlasher_2.0 (EEF)
 The EEF is a simple GUI for the [esptool](https://github.com/espressif/esptool) to flash ESP8266 & ESP32 microcontroller from Espressif. The EEF itself is also implemented in python like the esptool and is using tkinter as GUI framework. Tkinter is a standard library of python, so if you want using the ESPEasyFlasher_2.0 you have only install the [python package esptool](https://pypi.org/project/esptool/) with:
 ```batch    
