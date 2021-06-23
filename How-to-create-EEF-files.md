@@ -1,6 +1,7 @@
 # EEF Files
-.eef files are json files, which contains the parameter sets for the esptool. Have a look to the following examples of eef file content.
+.eef files are json files, which contains the parameter sets for the esptool. If eef files are available in the EEF path the files will be shown in the GUI otherwise the GUI will shown the bin files. 
 
+Have a look to the following examples of eef file content.
 **Attention: Do not add the --port parameter to the command list, this will be handled by the ESPEasyFlasher tool**
 
 ```json
