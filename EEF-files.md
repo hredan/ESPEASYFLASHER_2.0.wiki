@@ -1,4 +1,4 @@
-# EEF Files
+# How to create EEF Files
 .eef files are json files, which contains the parameter sets for the esptool. If eef files are available in the EEF path the files will be shown in the GUI otherwise the GUI will shown the bin files. 
 
 Have a look to the following examples of eef file content.
