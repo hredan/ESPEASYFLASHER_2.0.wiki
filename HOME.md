@@ -20,7 +20,7 @@ python --version
 you can check the python version, ESPEasyFlasher required Python 3.
 ## Features of EEF
 * EEF is a cross-platform software, because it is implemented as python script
-* Customization without source code changes over an json file
+* [Customization without source code changes over an json file](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/Customization-of-EEF)
 * Using your own logo to share your ESP ideas 
 * [easy configuration of esptool parameter by eef files](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/EEF-files)
 * [Integrated Serial Monitor](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/Serial-Monitor)
