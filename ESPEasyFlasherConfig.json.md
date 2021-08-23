@@ -1,0 +1,13 @@
+# Custumising the Layout of EEF by ESPEasyFlasherConfig.json
+```json
+{
+    "logo": true,
+    "devMode": false,
+    "serialMonitor" : true,
+    "espInfo" : true,
+    "baudRate": "460800",
+    "readStart": "0x00000", 
+    "readSize": "0x400000", 
+    "writeStart": "0x00000"
+}
+```
