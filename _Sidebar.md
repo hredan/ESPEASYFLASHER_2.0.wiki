@@ -2,7 +2,7 @@
 1. [Overview](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki)
 1. [EEF Customization](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/Customization-of-EEF)
     1. [your own logo](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/own-logo)
-    1. [EEF GUI Layout (ESPEasyFlasherConfig.json)](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/ESPEasyFlasherConfig.json)
+    1. [EEF GUI Layout](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/ESPEasyFlasherConfig.json)
          1. [Integrated Serial Monitor](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/Serial-Monitor)
     1. [EEF files](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/EEF-files)
 1. [ESP binaries](https://github.com/hredan/ESPEASYFLASHER_2.0/wiki/How-to-get-ESP-binary-files)
