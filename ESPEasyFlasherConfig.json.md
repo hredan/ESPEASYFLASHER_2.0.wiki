@@ -1,4 +1,5 @@
 # Customizing the Layout of EEF by ESPEasyFlasherConfig.json
+The ESPEasyFlasherConfig.json file contains the following content. With the data you can change the layout and behaviour of the EEF. More details you can find in the next sections.
 ```json
 {
     "logo": true,
